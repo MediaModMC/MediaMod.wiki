@@ -1,5 +1,3 @@
-## Debugging
-
 This wiki article will describe steps on debugging MediaMod.
 
 ### Using a Custom API host
