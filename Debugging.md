@@ -1,4 +1,4 @@
-# Debugging
+## Debugging
 
 This wiki article will describe steps on debugging MediaMod.
 
